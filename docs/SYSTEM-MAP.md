@@ -1,6 +1,6 @@
 # 打新系统图谱（2026-11-22 梳理）
 
-> 配套文档：接手操作手册见同目录 `HANDOVER.md`，开源脱敏清单见同目录 `open-source-prep.md`。
+> 配套文档：接手操作手册（HANDOVER.md）与开源脱敏清单（open-source-prep.md）为内部文件，不进公开库。
 
 ## 资源清单：18 个来源（按取数频率分层，2026-11-22 起生效；2026-11-23 撒网轮新增 forecast_league_desk、boltbook_alpha、aao_fun 3 源）
 
@@ -40,11 +40,11 @@
 | 任务 | 频率 | 实际取数 |
 |---|---|---|
 | binance-scanner-incremental | 每 15 分钟 | 热源每轮抓；温源每小时 1 次；冷源每天 1 次（分层后） |
-| binance-scanner-publish | 每小时整点 | 存活复核 + 评分 + 工作台发布 + 公开库 PROJECTS.md 更新 |
+| binance-scanner-publish | 每 2 小时（2026-11-25 起） | 存活复核 + 评分 + 工作台发布 + 公开库 PROJECTS.md 更新 |
 | binance-scanner-keywords | 每 12 小时（每天 2 次） | 关键词搜索线索包 |
 | binance-channels-daily-deep-dive | 每日 20:00 | 渠道深挖 |
 | agent-ecosystem-mint-hunt | 每 30 分钟 | X/广场四路发现 + 三项核验 + 免费直打 |
-| agentic-wallet-auto-exec | 每小时整点 | 工作台 ≥80 分自动打、到期自动领、可卖自动卖 |
+| agentic-wallet-auto-exec | 每 2 小时 | 工作台 ≥80 分自动打、到期自动领、可卖自动卖 |
 
 ## mintkit 模块（scanner/mintkit/，在 scanner/ 目录下以 `python3 -m mintkit.<模块>` 调用）
 
@@ -56,6 +56,10 @@
 | registry.py | 已打登记册判重 | is_registered / register（按合约+tx 去重）；`python3 -m mintkit.registry check <合约>` / `add '<json>'` |
 | logs.py | 日志原子追加 | append_log(path, line, dedupe_key)；`python3 -m mintkit.logs <文件> <行> --key <k>` |
 | round.py | 一键轮次器 | `python3 -m mintkit.round incremental`（collect→refresh→process-leads→export→status→budget）；`python3 -m mintkit.round publish_checks`（mint_scan→liveness_check→risk_score，摘要含 REPORT 行与分数行） |
+| read.py | 固定脚本读文件（替代 inline 读取） | `python3 -m mintkit.read <path> [--key a.b.c] [--lines N]`；文件缺失/坏 key 退出码 2，只读不写 |
+| nfttrack.py | NFT 持仓跟踪 | 对登记册每个 NFT 查 ownerOf 在手、各市场 operator 的 isApprovedForAll 授权快照、地板（合约调用/人工核实/无市场三态）；`python3 -m mintkit.nfttrack [--md <输出表>]`，状态写 nft_track_state.json，是卖后撤销授权清单的数据源 |
+| sellcheck.py | NFT 卖法核实清单生成 | 自动填 Sourcify/GoPlus/totalSupply/本钱包余额；卖出渠道、地板、挂单方法、卖出费用为人工必填项（永不代填）；`python3 -m mintkit.sellcheck <NFT合约> [--venue <名>] [--floor <bnb>] [--site <url>]`，全齐才判 READY |
+| factorywatch.py | 工厂合约事件监控（影子模式） | eth_getLogs 轮询 config 里登记的发射工厂合约，事件只写影子日志评估信噪比，**不喂核查/评分/看板**；`python3 -m mintkit.factorywatch [--max-blocks 5000]`，水位存 factory_watch_state.json |
 
 ## 依赖与出处
 
