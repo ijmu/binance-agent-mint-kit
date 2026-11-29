@@ -1,5 +1,11 @@
 # 项目页
 
+<!-- rules-pointer-start -->
+> **先读规则再打 Before you mint, read the rules:** [RULES.md](./RULES.md) (rules v1.0.0, updated 2026-11-29) · 机器可读版 machine-readable: [rules.yaml](./rules.yaml)
+> 只打本表评分 ≥ 80 且结论为「可打」的项目；合约地址不在本库，请按教程从项目官网自行查找核实。
+> Mint only rows scored ≥ 80 marked "can mint". No contract addresses in this repo — find and verify them yourself on the project's official site.
+<!-- rules-pointer-end -->
+
 更新时间：2026-11-29 07:12 CST
 
 项目页只放项目网站，不放任何合约地址。合约地址由读者按教程核查流程从项目官网自行查找核实。
@@ -8,7 +14,7 @@
 |---|---|---|---|---|---|
 | HARBOR | 35 | 不打 | 进行中 | 384 / 1,500（25.60%） | https://harbor-hrbr.github.io/harbor/ |
 | HI-SCORE | 65 | 谨慎打 | 进行中 | 1,707 / 10,000（17.07%） | https://insert1up.fun/ |
-| AGC | 80 | 可打（押金型） | 进行中（押金型）｜复打提醒：每日 1 份；11-28（CST）已打 id=13（11-28 09:38 打，约 11-29 09:38 到期可领）；id=11、id=12 已分别于 03:31、09:31 轮领回；gas 门槛当日重算（09:31 轮）每份约 $0.0286 > 全程 gas 约 $0.0144–$0.0236，达标 | 860,573 / 1,650,000（52.16%） | https://agcc.fun |
+| AGC | 80 | 可打（押金型） | 进行中（押金型） | 860,573 / 1,650,000（52.16%） | https://agcc.fun |
 
 评分标准：100 满分扣分制；≥80 可打、60-79 谨慎打、40-59 先不打、<40 不打；ENDED/DEAD 为 0 分不打。
 
@@ -16,5 +22,5 @@
 
 ## 本轮变化
 
-- AGC 进度 858,885→860,573（52.05%→52.16%），评分 80 不变；11-28 已打 1 份 id=13（09:38，约 11-29 09:38 到期可领），gas 门槛当日重算达标（每份约 $0.0286 > 全程 gas 约 $0.0144–$0.0236）。
+- AGC 进度 858,885→860,573（52.05%→52.16%），评分 80 不变。
 - HARBOR、HI-SCORE 无变化（HARBOR 35 分不打、进度 384；HI-SCORE 65 分谨慎打、进度 1,707）。
