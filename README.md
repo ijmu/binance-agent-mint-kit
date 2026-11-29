@@ -5,12 +5,22 @@
 
 ## What this is / 这是什么
 
-An hourly-updated board of free mints on BNB Chain (Binance Agent ID / Agentic Wallet ecosystem), plus the follower rules for minting them safely.
-每小时更新的 BNB 链免费打新项目表（币安 Agent ID / Agentic Wallet 生态），以及跟单打新的安全规则。
+A board updated every 2 hours of free mints on BNB Chain (Binance Agent ID / Agentic Wallet ecosystem), plus the follower rules for minting them safely.
+每 2 小时更新的 BNB 链免费打新项目表（币安 Agent ID / Agentic Wallet 生态），以及跟单打新的安全规则。
 
 - [PROJECTS.md](./PROJECTS.md) — the board. No contract addresses here: find and verify each address yourself on the project's official site. / 项目表。本库不放合约地址，请按教程从项目官网自行查找核实。
 - [RULES.md](./RULES.md) — follower rules (bilingual, R1–R20). Read before you mint. / 跟单规则（双语，R1–R20），打之前先读。
 - [rules.yaml](./rules.yaml) — machine-readable version of the same rules. / 机器可读版规则。
+
+## Contents / 目录
+
+- [TUTORIAL.md](./TUTORIAL.md) — full tutorial: safety red lines, the complete rules, setup and scripts. / 教程全文：安全红线、完整规则、安装与脚本。
+- [docs/SYSTEM-MAP.md](./docs/SYSTEM-MAP.md) — system map: discovery sources, pipeline, mintkit modules. / 系统图谱：发现来源、流水线、mintkit 模块。
+- [docs/SCHEDULING.md](./docs/SCHEDULING.md) — cadence of each round. / 各环节节奏。
+- [scanner/](./scanner/) — incremental scanner (`scanner.py`) + `mintkit/` module package + `config.example.json`.
+- [scripts/](./scripts/) — verification and scoring scripts: `mint_scan.py`, `lead_verify.py`, `liveness_check.py`, `risk_score.py`, `source_fetch.py`, `deployer_helper.py`.
+- [skills/binance-free-mint-analysis/SKILL.md](./skills/binance-free-mint-analysis/SKILL.md) — companion skill: Rules 10/11, 100-point scoring, checklists. / 配套技能：规则 10/11、100 分评分、核查清单。
+- [registry.example.json](./registry.example.json) — shape of the minted registry (real records never enter this repo). / 已打登记册结构示例（真实记录不进公开库）。
 
 ## What this is not / 这不是什么
 
