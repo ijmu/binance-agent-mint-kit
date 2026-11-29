@@ -6,15 +6,15 @@
 > Mint only rows scored ≥ 80 marked "can mint". No contract addresses in this repo — find and verify them yourself on the project's official site.
 <!-- rules-pointer-end -->
 
-更新时间：2026-11-29 07:12 CST
+更新时间：2026-11-29 14:19 CST
 
 项目页只放项目网站，不放任何合约地址。合约地址由读者按教程核查流程从项目官网自行查找核实。
 
 | 名称 | 评分 | 结论/指令 | 窗口 | 进度 | 项目网站 |
 |---|---|---|---|---|---|
 | HARBOR | 35 | 不打 | 进行中 | 384 / 1,500（25.60%） | https://harbor-hrbr.github.io/harbor/ |
-| HI-SCORE | 65 | 谨慎打 | 进行中 | 1,707 / 10,000（17.07%） | https://insert1up.fun/ |
-| AGC | 80 | 可打（押金型） | 进行中（押金型） | 860,573 / 1,650,000（52.16%） | https://agcc.fun |
+| HI-SCORE | 55 | 先不打 | 进行中 | 1,708 / 10,000（17.08%） | https://insert1up.fun/ |
+| AGC | 80 | 可打（押金型） | 进行中（押金型） | 866,320 / 1,650,000（52.50%） | https://agcc.fun |
 
 评分标准：100 满分扣分制；≥80 可打、60-79 谨慎打、40-59 先不打、<40 不打；ENDED/DEAD 为 0 分不打。
 
@@ -22,5 +22,6 @@
 
 ## 本轮变化
 
-- AGC 进度 858,885→860,573（52.05%→52.16%），评分 80 不变。
-- HARBOR、HI-SCORE 无变化（HARBOR 35 分不打、进度 384；HI-SCORE 65 分谨慎打、进度 1,707）。
+- HI-SCORE 评分 65→55，指令由「谨慎打」改为「先不打」：链上进度停滞 6.1 小时（停滞扣分 −10 重新计入），进度 1,707→1,708。
+- AGC 进度 860,573→866,320（52.16%→52.50%），评分 80 不变。
+- HARBOR 无变化（35 分不打、进度 384）。
