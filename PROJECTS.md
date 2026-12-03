@@ -1,12 +1,12 @@
 # 项目页
 
 <!-- rules-pointer-start -->
-> **先读规则再打 Before you mint, read the rules:** [RULES.md](./RULES.md) (rules v1.0.0, updated 2026-11-29) · 机器可读版 machine-readable: [rules.yaml](./rules.yaml)
+> **先读规则再打 Before you mint, read the rules:** [RULES.md](./RULES.md) (rules v1.1.0, updated 2026-12-03) · 机器可读版 machine-readable: [rules.yaml](./rules.yaml)
 > 只打本表评分 ≥ 80 且结论为「可打」的项目；合约地址不在本库，请按教程从项目官网自行查找核实。
 > Mint only rows scored ≥ 80 marked "can mint". No contract addresses in this repo — find and verify them yourself on the project's official site.
 <!-- rules-pointer-end -->
 
-更新时间：2026-12-03 12:50 CST
+更新时间：2026-12-03 15:51 CST
 
 项目页只放项目网站，不放任何合约地址。合约地址由读者按教程核查流程从项目官网自行查找核实。
 
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|
 | HARBOR | 35 | 不打 | 进行中 | 384 / 1,500（25.60%） | https://harbor-hrbr.github.io/harbor/ |
 | HI-SCORE | 65 | 谨慎打 | 进行中 | 1,719 / 10,000（17.19%） | https://insert1up.fun/ |
-| AGC | 80 | 可打（押金型） | 进行中（押金型） | 905,336 / 1,650,000（54.87%） | https://agcc.fun |
+| AGC | 70 | 谨慎打（押金型） | 进行中（押金型） | 906,025 / 1,650,000（54.91%） | https://agcc.fun |
 
 评分标准：100 满分扣分制；≥80 可打、60-79 谨慎打、40-59 先不打、<40 不打；ENDED/DEAD 为 0 分不打。
 
@@ -36,7 +36,8 @@
 
 ## 本轮变化
 
-- HI-SCORE 评分 55→65、结论「先不打」→「谨慎打」：链上进度恢复移动（1,718→1,719），上一轮约 32.0 小时停滞扣分消除；仍因源码未验证、池子极薄等扣 35 分，未达 80 可打线。
-- AGC 进度 903,059→905,336（54.87%），评分 80、结论可打（押金型）不变。
-- HARBOR 无评分变化（35 分不打、进度 384 不变，链上进度停滞约 148.6 小时，池子未注资）。
+- AGC 评分 80→70、结论「可打（押金型）」→「谨慎打（押金型）」：新增阶段/奖励变化扣 10 分（第 7 期每份奖励减半），未达 80 可打线；进度 905,336→906,025（54.91%）。
+- 跟单规则更新至 v1.1.0：评分新增阶段/奖励变化评估（不利变化降分并触发打前复核），详见 RULES.md R7 与 rules.yaml。
+- HI-SCORE 无评分变化（65 分谨慎打、进度 1,719 不变，本轮停滞约 3.0 小时，未满 6 小时停滞扣分线）。
+- HARBOR 无评分变化（35 分不打、进度 384 不变，链上进度停滞约 151.7 小时，池子未注资）。
 - 无新增项目、无撤下项目。
