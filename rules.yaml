@@ -1,7 +1,7 @@
 # binance-agent-mint-kit — machine-readable follower rules
 # Human text: RULES.md (same rule IDs R1..R20). This file is generated; do not edit by hand.
-version: 1.0.0
-updated: 2026-11-29
+version: 1.1.0
+updated: 2026-12-03
 rules_version_note: "major=hard-line change, minor=number change, patch=wording"
 
 gates:
@@ -17,6 +17,8 @@ gates:
     forbid_signature_in_mint_call: true
     min_score: 80
     require_action_mint: true
+    stage_reward_adverse_change_lowers_score: true   # epoch/phase reward assessment since v1.1.0
+    stage_reward_change_triggers_review: true
   rule10_exclude: [fixed_lock, lock_until_sellout, owner_can_pause_or_close, pool_only_after_sellout, no_cap_or_cap_unreadable, needs_social_task, no_independent_website]
   rule11_exclude: [same_deployer_3plus_in_24h, deployer_blacklisted, same_template_3plus_in_24h]
   rule11_caution: [deployer_wallet_age_lt_8h, distinct_minters_lt_20_progress_untrusted]
