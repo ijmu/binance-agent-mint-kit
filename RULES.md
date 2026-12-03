@@ -1,4 +1,4 @@
-# Follower Rules — 跟单规则 (rules v1.0.0, updated 2026-11-29)
+# Follower Rules — 跟单规则 (rules v1.1.0, updated 2026-12-03)
 
 > Read this before you mint. If you cannot verify a rule, do not mint.
 > 打之前先读本文件。核实不了就不打。
@@ -47,9 +47,9 @@ This repo holds no contract addresses. Find the contract address on the project'
 
 ## 2. Operating rules / 操作口径 (R7–R16)
 ### R7
-Mint only when all three hold: verification fully passes (first-party contract, price exactly 0, audit riskLevel ≤ 3 with no RISK flag, sell tax ≤ 10%, mint call with no transfer / unlimited approval / signature) + 100-point score ≥ 80 + action = mint. Missing any one means do not mint.
+Mint only when all three hold: verification fully passes (first-party contract, price exactly 0, audit riskLevel ≤ 3 with no RISK flag, sell tax ≤ 10%, mint call with no transfer / unlimited approval / signature) + 100-point score ≥ 80 + action = mint. Missing any one means do not mint. The score also assesses stage/reward changes for projects with epoch or phase rewards: an adverse change (e.g. a halved per-share reward, an unfavorable phase advance, a sharp liquidity drop) lowers the score and triggers re-verification before any mint.
 
-打的标准：核验全过（第一方合约、价恰好 0、审计 riskLevel ≤3 无 RISK 且税 ≤10%、调用无转账/无限授权/签名）+ 100 分评分 ≥80 + action=mint，三者缺一不打。
+打的标准：核验全过（第一方合约、价恰好 0、审计 riskLevel ≤3 无 RISK 且税 ≤10%、调用无转账/无限授权/签名）+ 100 分评分 ≥80 + action=mint，三者缺一不打。评分同时评估有期数/阶段奖励项目的阶段与奖励变化：出现不利变化（如每份奖励减半、阶段推进不利、流动性显著下降）会降分并触发打前复核。
 
 ### R8
 Rule 10 is a one-vote veto — any single item excludes the project: (10a) token has a fixed-duration lock (e.g. 30 days, 1 year, 365 days); (10b) token is locked until sellout; (10c) owner or admin can pause minting, close claiming, declare the sale failed, or shut the project down with a single action; (10d) the pool or trading opens only after the whole sale sells out; (10e) the free share has no cap, or the cap is unpublished or unreadable; (10f) minting needs a social task (follow, post, exchange a permit); (10g) no independent official website of its own domain. A lock that lifts only when the pool opens is fine.
@@ -130,5 +130,7 @@ A score is an assessment at one point in time, not a promise: re-verify before y
 - <20 个钱包的进度：几个钱包就能把进度条刷满，不可信。
 
 ## 5. Changelog / 变更日志
+- 2026-12-03 (v1.1.0): R7 scoring now includes stage/reward-change assessment; adverse changes lower the score and trigger re-verification. Thresholds unchanged.
+- 2026-12-03（v1.1.0）：R7 评分新增阶段/奖励变化评估，不利变化降分并触发复核；门槛不变。
 - 2026-11-29 (v1.0.0): initial public rules. R12: sell threshold $1 removed; sell when net > 0.
 - 2026-11-29（v1.0.0）：首版公开规则。R12：卖出门槛取消 $1，净值>0 即卖。
