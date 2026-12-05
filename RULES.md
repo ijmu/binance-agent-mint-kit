@@ -1,4 +1,4 @@
-# Follower Rules — 跟单规则 (rules v1.1.0, updated 2026-12-03)
+# Follower Rules — 跟单规则 (rules v2.0.0, updated 2026-12-05)
 
 > Read this before you mint. If you cannot verify a rule, do not mint.
 > 打之前先读本文件。核实不了就不打。
@@ -10,7 +10,7 @@
 - [ ] R9 no Rule 11 exclusion? / R9 Rule 11 无命中？
 - [ ] R7 score ≥ 80 and action = mint? / R7 评分 ≥80 且结论可打？
 - [ ] R10 deposit? caps + fully-refundable verified? / R10 押金型？caps 与可退验证？
-- [ ] R13 NFT? sell path + highest bid found? / R13 NFT？卖法与最高出价先找到？
+- [ ] R13 NFT? pure NFT skipped, dual projects follow token rules? / R13 NFT？纯 NFT 跳过、双有走代币规则？
 - [ ] R15/R16 know how to sell, revoke after sale? / R15/R16 知道怎么卖、卖完撤销授权？
 Any "No" = STOP. 任一 No 即停手。
 
@@ -67,19 +67,19 @@ Deposit-type projects: mint only ones whose full refund is verified. Caps: in-de
 押金型只打已验证可全额退的；caps：单项目在押 ≤0.01 BNB、总在押 ≤0.01 BNB、单日新增 ≤0.01 BNB。
 
 ### R11
-Daily-repeat projects: the sellable value of one share's reward must be ≥ the full gas of mint + claim + sell, recomputed daily. If it cannot cover gas, do not mint. Claiming an expired deposit is not affected by this gate — claim it anyway.
+Daily-repeat projects (batch strategy, since 2026-12-05): mint into a batch when the 7-day median sellable value of one share's reward is ≥ 0.000023 BNB (≈ batch-of-7 gas × 1.3). Sell the batch when one share's value reaches the full-gas line (0.000050 BNB), or when 7 shares are claimed, or after 7 days held; inventory capped at 14 shares per wallet. Claiming an expired deposit is not affected by this gate — claim it anyway.
 
-每日重复打的项目：每份奖励可卖价值必须 ≥ 全程 gas（打+领+卖三笔），每天重算，亏本就不打；领回已到期押金不受门槛影响，照常领。
+每日重复打的项目（批量策略，2026-12-05 起）：近 7 天每份奖励可卖价值中位数 ≥0.000023 BNB（约批量 7 份 gas×1.3）才打入攒批；单份价值达全程 gas 线（0.000050 BNB）、或已领满 7 份、或持有满 7 天时批量卖出；库存上限 14 份/钱包。领回已到期押金不受门槛影响，照常领。
 
 ### R12
-Sell the whole position for BNB when the whole-position quote minus gas and sell tax has net value > 0 (no $1 floor since 2026-11-29). Net ≤ 0 means do not sell — wait for the next round. No pool or no quote means do not sell.
+Sell the whole position for BNB when the whole-position quote minus gas and sell tax has net value > 0 (no $1 floor since 2026-11-29). Net ≤ 0 means do not sell — wait for the next round. No pool or no quote means do not sell. Daily-repeat projects follow the batch sell triggers in R11 instead of selling on first positive net.
 
-卖出：整仓报价扣 gas 与税费后净值 > 0 即全仓卖出换 BNB（2026-11-29 起取消 $1 门槛）；净值 ≤0 不卖，等下轮；无池子/无报价不卖。
+卖出：整仓报价扣 gas 与税费后净值 > 0 即全仓卖出换 BNB（2026-11-29 起取消 $1 门槛）；净值 ≤0 不卖，等下轮；无池子/无报价不卖。每日打项目按 R11 批量触发卖出，不因净值刚转正就单卖。
 
 ### R13
-NFT: before minting, know where and how to sell it first — a market, a highest bid, mint progress > 80%, and heat. Mint only "NFT + token" projects or ones with a verified sell path. Sell to the highest bidder, then revoke all approvals.
+NFT: pure NFT projects are not minted. Only "NFT + token" projects may be considered, and they follow the token rules (R7, R12, R15, R16); the NFT part is never a reason to mint.
 
-NFT：打之前必须先知道去哪里卖、怎么卖——有市场、有最高出价、铸造进度 >80% 且有热度才打；只打「NFT+代币」双有或卖法已验证的；打完卖给出价最高者，然后撤销全部授权。
+NFT：纯 NFT 项目不打；只有「NFT+代币」双有项目可按代币规则（R7、R12、R15、R16）评估，NFT 部分不作打的理由。
 
 ### R14
 At most 2 new mints per round (daily-repeat projects excepted). Skip when the preview simulation reverts; do not retry the same project again in the same round after a failure. Before minting, check the balance and the registry — skip if already claimed or registered.
