@@ -1,7 +1,7 @@
 # binance-agent-mint-kit — machine-readable follower rules
 # Human text: RULES.md (same rule IDs R1..R20). This file is generated; do not edit by hand.
-version: 1.1.0
-updated: 2026-12-03
+version: 2.0.0
+updated: 2026-12-05
 rules_version_note: "major=hard-line change, minor=number change, patch=wording"
 
 gates:
@@ -28,17 +28,21 @@ gates:
   skip_on_preview_revert: true
   no_retry_same_round_after_failure: true
   daily_repeat:
-    require_reward_value_gte_full_gas: true   # mint + claim + sell
-    recompute_daily: true
+    strategy: batch   # since 2026-12-05
+    median_window_days: 7
+    median_min_bnb: 0.000023   # ~ batch-of-7 gas x 1.3
+    sell_trigger_bnb: 0.00005   # full-gas line (spike)
+    batch_size: 7
+    max_hold_days: 7
+    inventory_cap_per_wallet: 14
   sell:
     sell_when_net_usd_gt: 0   # whole-position quote minus gas and sell tax; no $1 floor since 2026-11-29
+    daily_repeat_uses_batch_triggers: true
     sell_whole_position: true
     sell_into: BNB
   nft:
-    require_sell_path_first: true
-    require_highest_bid_before_mint: true
-    require_mint_progress_pct_gt: 80
-    require_heat: true
+    pure_nft_minting: false   # pure NFT projects are not minted (closed 2026-12-05)
+    nft_plus_token_follows_token_rules: true
   after_mint:
     stop_following_project: true
     revoke_all_approvals_after_sale: true
