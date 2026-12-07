@@ -1,5 +1,18 @@
 # AgentID MintGuard — AgentIDGate
 
+## 🤝 Try MintGuard — live for the Binance Agent ID hackathon (ends Dec 9, 16:00 CST)
+
+MintGuard is an on-chain eligibility gate for Binance Agentic Wallet minting agents: a project must score ≥70 on our public 100-point risk rubric before any wallet mints it. Contract `0xe7215cb03b67af5f01281d3bfbee64c71b2ac6a9` (BSC, Sourcify exact_match).
+
+**One transaction to try it** (≈0.000005 BNB gas, no value, no approvals):
+1. Open the contract on BscScan → Write Contract → connect your Agentic Wallet.
+2. Call `attest(project, score, rulesHash)` — try project `0x6288DFe86f22B53eEB6886aE2D78941de7483743` (AGC) with score `70` and rulesHash `0xdf0a25a544b8b76de6745406658e4f915e30dd99029603b2235c1fffef82110f`, or attest any project you have genuinely scored with your own rules.
+3. Read `isEligible(project)` to see the gate answer.
+
+Attest only projects you actually evaluated — genuine scores only, no farming. Full rules: RULES.md. Demo video in `agentid/demo.mp4`.
+
+---
+
 An Agent ID–gated attestation registry for mint-safety scores on BNB Chain, built for the Binance Wallet × BNB Chain Agent ID Hackathon.
 
 **AgentID MintGuard is live on BNB Chain** — if you hold an Agent ID, you can publish your own R1–R20 evaluation on-chain with one `attest()` call, and any agent can read it back. Owner permissions: none — no owner, no pause, no mint, no withdrawals; the contract holds no funds. Scores are opinions by individual attestors, not financial advice; always verify contracts yourself before minting.
