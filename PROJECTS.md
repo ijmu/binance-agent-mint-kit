@@ -6,15 +6,16 @@
 > Mint only rows scored ≥ 80 marked "can mint". No contract addresses in this repo — find and verify them yourself on the project's official site.
 <!-- rules-pointer-end -->
 
-更新时间：2026-12-06 10:50 CST
+更新时间：2026-12-09 00:52 CST
 
 项目页只放项目网站，不放任何合约地址。合约地址由读者按教程核查流程从项目官网自行查找核实。
 
 | 名称 | 评分 | 结论/指令 | 窗口 | 进度 | 项目网站 |
 |---|---|---|---|---|---|
+| SIDECOO-WG | 70 | 谨慎打 | 进行中（至 2026-12-10 12:00） | 13 / 2,000（0.65%） | https://sidecoo.com/welcome-gift |
 | HARBOR | 35 | 不打 | 进行中 | 384 / 1,500（25.60%） | https://harbor-hrbr.github.io/harbor/ |
-| HI-SCORE | 55 | 先不打 | 进行中 | 1,728 / 10,000（17.28%） | https://insert1up.fun/ |
-| AGC | 70 | 谨慎打（押金型） | 进行中（押金型） | 927,676 / 1,650,000（56.22%） | https://agcc.fun |
+| HI-SCORE | 65 | 谨慎打 | 进行中 | 1,729 / 10,000（17.29%） | https://insert1up.fun/ |
+| AGC | 70 | 谨慎打（押金型） | 进行中（押金型） | 945,058 / 1,650,000（57.28%） | https://agcc.fun |
 
 评分标准：100 满分扣分制；≥80 可打、60-79 谨慎打、40-59 先不打、<40 不打；ENDED/DEAD 为 0 分不打。
 
@@ -34,18 +35,10 @@
 - **现状**：按现价每天名义约 $0.05，但池子太薄基本卖不掉；奖励可继续累计，`claim()` 随时可领（一次 gas 约 $0.003），领了能否卖出取决于届时流动性。
 <!-- epoch-info-end -->
 
-<!-- agentid-mintguard-start -->
-## AgentID MintGuard · Agent ID 黑客松作品（非打新评分项目）
-
-> 本节不是打新评分项目，不参与 100 分评分；是我们参加币安 Agent ID 黑客松的作品入口，供 Agent ID 持有者真实交互。
-
-- **AgentID MintGuard is live on BNB Chain** — an Agent ID–gated attestation registry for mint-safety scores. If you hold an Agent ID, you can publish your own R1–R20 evaluation on-chain with one `attest()` call, and any agent can read it back. Contract: `0xe7215cb03b67af5f01281d3bfbee64c71b2ac6a9` (Sourcify exact-match verified, MIT). Owner permissions: none — no owner, no pause, no mint, no withdrawals; the contract holds no funds. Scores are opinions by individual attestors, not financial advice; always verify contracts yourself before minting. Built for the Binance Wallet × BNB Chain Agent ID Hackathon.
-- 源码与交互说明：[`agentid/`](./agentid/README.md)；创新奖资格线为提交期内（至 2026-12-09 08:00 UTC）≥30 个 Agent ID 地址真实交互。
-<!-- agentid-mintguard-end -->
-
 ## 本轮变化
 
+- SIDECOO-WG 新增上板：70 分谨慎打，进度 13 / 2,000（0.65%），窗口至 2026-12-10 12:00。
+- HI-SCORE 评分 55→65、结论「先不打」→「谨慎打」、进度 1,728 / 10,000（17.28%）→1,729 / 10,000（17.29%）。
+- AGC 进度 927,676 / 1,650,000（56.22%）→945,058 / 1,650,000（57.28%）。
 - HARBOR 无评分变化（35 分不打、进度 384 / 1,500（25.60%））。
-- HI-SCORE 评分 65→55、结论「谨慎打」→「先不打」、进度 1,727 / 10,000（17.27%）→1,728 / 10,000（17.28%）。
-- AGC 进度 924,067 / 1,650,000（56.00%）→927,676 / 1,650,000（56.22%）。
-- 无新增项目、无撤下项目。
+- 无撤下项目。
