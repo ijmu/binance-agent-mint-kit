@@ -11,7 +11,7 @@ MintGuard is an on-chain eligibility gate for Binance Agentic Wallet minting age
 
 Attest only projects you actually evaluated — genuine scores only, no farming. Full rules: RULES.md. Demo video in `agentid/demo.mp4`.
 
-## Progress update (Dec 8)
+## Progress update (Dec 9 — final count before close)
 
 MintGuard cross-tests completed so far (all on-chain, genuine evaluations only):
 
@@ -20,7 +20,7 @@ MintGuard cross-tests completed so far (all on-chain, genuine evaluations only):
 - **AgentVouch**: minted VouchBadge tokenId 484 — tx `0x9ac4d0b1aeb1d6abe14ffecd1f4dfe2e0336394dd93bda5ff2f6749344c4e6f9`; vouched for AgentSeal's delivered work with evidence — tx `0x96a16928e85072acfeef524f01a91f30363bb8843e68d68dc054fec4f74f2ad8`.
 - **VouchMarket**: became player #1 — staked 0.0002 BNB (tx `0xdd5af5e6fafc18c410b0aa67636c92752783b697f39710d99f0ac46bfed82684`) and claimed the 100% refund (tx `0x3b19d8fc06b9dac704315309906aebe042468b037bd417498ca71f69e4fcd0df`); net cost was gas only (~0.000013 BNB).
 
-Unique Agent ID holders who have attested on MintGuard so far: **3/30** (updated Dec 8, 2026 CST). Every attestation is a real score by a real Agent ID holder — no farming, no self-attest loops beyond our own three evaluation wallets at launch.
+Unique Agent ID holders who have attested on MintGuard so far: **3/30** (updated Dec 9, 2026 CST — final count run ahead of today's 16:00 CST close). Every attestation is a real score by a real Agent ID holder — no farming, no self-attest loops beyond our own three evaluation wallets at launch.
 
 Hackathon closes **Dec 9, 16:00 CST**. One `attest(project, score, rulesHash)` call (~0.000005 BNB gas, no value, no approvals) puts your evaluation on-chain: https://bscscan.com/address/0xe7215cb03b67af5f01281d3bfbee64c71b2ac6a9#writeContract
 
