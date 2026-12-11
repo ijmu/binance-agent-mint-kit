@@ -35,3 +35,10 @@ Not financial advice. Scores are a point-in-time assessment, not a promise of re
 - Wallet: Binance Agentic Wallet — baw CLI (npm @binance/agentic-wallet; github.com/binance/binance-skills-hub)
 - Swaps: PancakeSwap V2 Router
 - X-post mirrors (e.g. fxtwitter) are read-only information sources, not official, and never a basis for execution.
+
+## Project status / 项目状态（2026-12-11）
+
+- Status: live. The board (PROJECTS.md) is refreshed every 2 hours; the scanner and verification/scoring scripts in this repo are the same pipeline that produces it. / 状态：在营。项目表每 2 小时更新，本仓扫描器与核查/评分脚本即其生产管线。
+- Monetization path: this kit is a tool-and-education asset (tutorial, scanner, verification & scoring scripts, companion skill). It sells tools and education only — never return promises, never paid signals. / 变现路径：工具与教育资产（教程、扫描器、核查/评分脚本、配套技能），只卖工具与教育，不承诺收益、不卖付费信号。
+- Promotion surface: this GitHub repo is the public surface; no standalone domain yet. / 推广面：本 GitHub 仓库即公开面，暂无独立域名。
+- See [docs/FAQ.md](./docs/FAQ.md) for common questions. / 常见问题见 docs/FAQ.md。
